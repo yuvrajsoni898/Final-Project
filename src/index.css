@@ -1,0 +1,492 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* ==========================================================================
+     DEFAULT: PocketPilot Fintech Navy & Subtle Purple
+     ========================================================================== */
+  :root {
+    --brand-50: 245 243 255;
+    --brand-100: 237 233 254;
+    --brand-200: 221 214 254;
+    --brand-300: 196 181 253;
+    --brand-400: 167 139 250;
+    --brand-500: 139 92 246;
+    --brand-600: 124 58 237;
+    --brand-700: 109 40 217;
+    --brand-800: 91 33 182;
+    --brand-900: 76 29 149;
+    --brand-950: 46 16 101;
+
+    --accent-50: 238 242 255;
+    --accent-100: 224 231 255;
+    --accent-200: 199 210 254;
+    --accent-300: 165 180 252;
+    --accent-400: 129 140 248;
+    --accent-500: 99 102 241;
+    --accent-600: 79 70 229;
+    --accent-700: 67 56 202;
+    --accent-800: 55 48 163;
+    --accent-900: 49 46 129;
+    --accent-950: 30 27 75;
+
+    /* Light Theme Backgrounds */
+    --app-bg: #f8fafc;
+    --app-bg-gradient: radial-gradient(at 10% 10%, rgba(124, 58, 237, 0.06) 0px, transparent 50%),
+                        radial-gradient(at 90% 90%, rgba(99, 102, 241, 0.06) 0px, transparent 50%);
+    --app-text: #0f172a;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --card-border: rgba(226, 232, 240, 0.85);
+  }
+
+  html.dark {
+    --app-bg: #070b14;
+    --app-bg-gradient: radial-gradient(at 15% 5%, rgba(124, 58, 237, 0.14) 0px, transparent 50%),
+                        radial-gradient(at 85% 90%, rgba(79, 70, 229, 0.12) 0px, transparent 50%),
+                        linear-gradient(180deg, #070b14 0%, #090e1c 100%);
+    --app-text: #f8fafc;
+    --card-bg: rgba(13, 20, 36, 0.88);
+    --card-border: rgba(148, 163, 184, 0.14);
+  }
+
+  /* ==========================================================================
+     1. DOCTOR DOOM THEME (Latverian Royal Emerald & Titanium Gold)
+     ========================================================================== */
+  html.theme-doom {
+    --brand-50: 240 253 244;
+    --brand-100: 220 252 231;
+    --brand-200: 187 247 208;
+    --brand-300: 134 239 172;
+    --brand-400: 74 222 128;
+    --brand-500: 22 163 74;
+    --brand-600: 21 128 61;
+    --brand-700: 22 101 52;
+    --brand-800: 20 83 45;
+    --brand-900: 5 46 22;
+    --brand-950: 3 28 14;
+
+    --accent-50: 254 252 232;
+    --accent-100: 254 249 195;
+    --accent-200: 254 240 138;
+    --accent-300: 253 224 71;
+    --accent-400: 250 204 21;
+    --accent-500: 202 138 4;
+    --accent-600: 161 98 7;
+    --accent-700: 133 77 14;
+    --accent-800: 113 63 18;
+    --accent-900: 66 32 6;
+    --accent-950: 42 20 3;
+
+    /* Light Doom Theme */
+    --app-bg: #f3f8f4;
+    --app-bg-gradient: radial-gradient(at 10% 10%, rgba(22, 163, 74, 0.14) 0px, transparent 50%),
+                        radial-gradient(at 90% 85%, rgba(202, 138, 4, 0.12) 0px, transparent 50%);
+    --app-text: #052e16;
+    --card-bg: rgba(255, 255, 255, 0.88);
+    --card-border: rgba(187, 247, 208, 0.7);
+  }
+
+  html.dark.theme-doom {
+    /* Latverian Fortress Midnight Green */
+    --app-bg: #05120a;
+    --app-bg-gradient: radial-gradient(at 15% 15%, rgba(22, 163, 74, 0.28) 0px, transparent 55%),
+                        radial-gradient(at 85% 85%, rgba(202, 138, 4, 0.22) 0px, transparent 55%),
+                        linear-gradient(to bottom, #05120a, #030a05);
+    --app-text: #ecfdf5;
+    --card-bg: rgba(7, 24, 13, 0.88);
+    --card-border: rgba(34, 197, 94, 0.25);
+  }
+
+  /* ==========================================================================
+     2. SPIDER-MAN THEME (Marvel Queens Crimson Red & Web Blue)
+     ========================================================================== */
+  html.theme-spiderman {
+    --brand-50: 254 242 242;
+    --brand-100: 254 226 226;
+    --brand-200: 254 202 202;
+    --brand-300: 252 165 165;
+    --brand-400: 248 113 113;
+    --brand-500: 239 68 68;
+    --brand-600: 220 38 38;
+    --brand-700: 185 28 28;
+    --brand-800: 153 27 27;
+    --brand-900: 127 29 29;
+    --brand-950: 69 10 10;
+
+    --accent-50: 239 246 255;
+    --accent-100: 219 234 254;
+    --accent-200: 191 219 254;
+    --accent-300: 147 197 253;
+    --accent-400: 96 165 250;
+    --accent-500: 59 130 246;
+    --accent-600: 37 99 235;
+    --accent-700: 29 78 216;
+    --accent-800: 30 64 175;
+    --accent-900: 30 58 138;
+    --accent-950: 23 37 84;
+
+    /* Light Spidey Theme */
+    --app-bg: #faf7f7;
+    --app-bg-gradient: radial-gradient(at 10% 10%, rgba(239, 68, 68, 0.12) 0px, transparent 50%),
+                        radial-gradient(at 90% 85%, rgba(59, 130, 246, 0.12) 0px, transparent 50%);
+    --app-text: #1e1b4b;
+    --card-bg: rgba(255, 255, 255, 0.88);
+    --card-border: rgba(254, 202, 202, 0.7);
+  }
+
+  html.dark.theme-spiderman {
+    /* Queens Midnight Sky Web */
+    --app-bg: #070b16;
+    --app-bg-gradient: radial-gradient(at 15% 15%, rgba(220, 38, 38, 0.28) 0px, transparent 55%),
+                        radial-gradient(at 85% 85%, rgba(37, 99, 235, 0.25) 0px, transparent 55%),
+                        linear-gradient(to bottom, #070b16, #03050c);
+    --app-text: #fef2f2;
+    --card-bg: rgba(12, 19, 36, 0.88);
+    --card-border: rgba(59, 130, 246, 0.28);
+  }
+
+  /* ==========================================================================
+     3. IRON MAN THEME (Stark Hot-Rod Crimson Red & Arc Reactor Gold)
+     ========================================================================== */
+  html.theme-ironman {
+    --brand-50: 255 241 242;
+    --brand-100: 255 228 230;
+    --brand-200: 254 205 211;
+    --brand-300: 253 164 175;
+    --brand-400: 251 113 133;
+    --brand-500: 225 29 72;
+    --brand-600: 190 18 60;
+    --brand-700: 159 18 57;
+    --brand-800: 136 19 55;
+    --brand-900: 76 5 25;
+    --brand-950: 48 3 16;
+
+    --accent-50: 255 251 235;
+    --accent-100: 254 243 199;
+    --accent-200: 253 230 138;
+    --accent-300: 252 211 77;
+    --accent-400: 251 191 36;
+    --accent-500: 245 158 11;
+    --accent-600: 217 119 6;
+    --accent-700: 180 83 9;
+    --accent-800: 146 64 14;
+    --accent-900: 120 53 15;
+    --accent-950: 69 26 3;
+
+    /* Light Stark Theme */
+    --app-bg: #fff8f8;
+    --app-bg-gradient: radial-gradient(at 10% 10%, rgba(225, 29, 72, 0.14) 0px, transparent 50%),
+                        radial-gradient(at 90% 85%, rgba(245, 158, 11, 0.14) 0px, transparent 50%);
+    --app-text: #4c0519;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --card-border: rgba(254, 205, 211, 0.8);
+  }
+
+  html.dark.theme-ironman {
+    /* Stark High-Tech Carbon Black */
+    --app-bg: #140508;
+    --app-bg-gradient: radial-gradient(at 15% 15%, rgba(225, 29, 72, 0.32) 0px, transparent 55%),
+                        radial-gradient(at 85% 85%, rgba(245, 158, 11, 0.25) 0px, transparent 55%),
+                        linear-gradient(to bottom, #140508, #090204);
+    --app-text: #fff1f2;
+    --card-bg: rgba(28, 9, 14, 0.9);
+    --card-border: rgba(245, 158, 11, 0.3);
+  }
+
+  /* ==========================================================================
+     4. THE INCREDIBLE HULK THEME (Gamma Radioactive Green & Smash Purple)
+     ========================================================================== */
+  html.theme-hulk {
+    --brand-50: 240 253 244;
+    --brand-100: 220 252 231;
+    --brand-200: 187 247 208;
+    --brand-300: 134 239 172;
+    --brand-400: 74 222 128;
+    --brand-500: 34 197 94;
+    --brand-600: 22 163 74;
+    --brand-700: 21 128 61;
+    --brand-800: 22 101 52;
+    --brand-900: 20 83 45;
+    --brand-950: 5 46 22;
+
+    --accent-50: 250 245 255;
+    --accent-100: 243 232 255;
+    --accent-200: 233 213 255;
+    --accent-300: 216 180 254;
+    --accent-400: 192 132 252;
+    --accent-500: 168 85 247;
+    --accent-600: 147 51 234;
+    --accent-700: 126 34 206;
+    --accent-800: 107 33 168;
+    --accent-900: 88 28 135;
+    --accent-950: 59 7 100;
+
+    /* Light Hulk Theme */
+    --app-bg: #f2fcf4;
+    --app-bg-gradient: radial-gradient(at 10% 10%, rgba(34, 197, 94, 0.14) 0px, transparent 50%),
+                        radial-gradient(at 90% 85%, rgba(168, 85, 247, 0.12) 0px, transparent 50%);
+    --app-text: #14532d;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --card-border: rgba(187, 247, 208, 0.8);
+  }
+
+  html.dark.theme-hulk {
+    /* Gamma Radiation Subterranean Vault */
+    --app-bg: #041207;
+    --app-bg-gradient: radial-gradient(at 15% 15%, rgba(34, 197, 94, 0.32) 0px, transparent 55%),
+                        radial-gradient(at 85% 85%, rgba(147, 51, 234, 0.28) 0px, transparent 55%),
+                        linear-gradient(to bottom, #041207, #020803);
+    --app-text: #f0fdf4;
+    --card-bg: rgba(8, 26, 13, 0.9);
+    --card-border: rgba(34, 197, 94, 0.3);
+  }
+
+  /* ==========================================================================
+     5. THOR THEME (Asgardian Storm Lightning Cyan & Mjolnir Gold)
+     ========================================================================== */
+  html.theme-thor {
+    --brand-50: 240 249 255;
+    --brand-100: 224 242 254;
+    --brand-200: 186 230 253;
+    --brand-300: 125 211 252;
+    --brand-400: 56 189 248;
+    --brand-500: 2 132 199;
+    --brand-600: 3 105 161;
+    --brand-700: 7 89 133;
+    --brand-800: 12 74 110;
+    --brand-900: 8 47 73;
+    --brand-950: 5 30 48;
+
+    --accent-50: 254 252 232;
+    --accent-100: 254 249 195;
+    --accent-200: 254 240 138;
+    --accent-300: 253 224 71;
+    --accent-400: 250 204 21;
+    --accent-500: 234 179 8;
+    --accent-600: 202 138 4;
+    --accent-700: 161 98 7;
+    --accent-800: 133 77 14;
+    --accent-900: 113 63 18;
+    --accent-950: 66 32 6;
+
+    /* Light Thor Theme */
+    --app-bg: #f4f8fe;
+    --app-bg-gradient: radial-gradient(at 10% 10%, rgba(2, 132, 199, 0.14) 0px, transparent 50%),
+                        radial-gradient(at 90% 85%, rgba(234, 179, 8, 0.14) 0px, transparent 50%);
+    --app-text: #082f49;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --card-border: rgba(186, 230, 253, 0.8);
+  }
+
+  html.dark.theme-thor {
+    /* Asgardian Bifrost Cosmic Storm */
+    --app-bg: #040816;
+    --app-bg-gradient: radial-gradient(at 15% 15%, rgba(2, 132, 199, 0.32) 0px, transparent 55%),
+                        radial-gradient(at 85% 85%, rgba(234, 179, 8, 0.25) 0px, transparent 55%),
+                        linear-gradient(to bottom, #040816, #02040c);
+    --app-text: #f0f9ff;
+    --card-bg: rgba(8, 17, 38, 0.9);
+    --card-border: rgba(56, 189, 248, 0.3);
+  }
+
+  body {
+    background-color: var(--app-bg);
+    background-image: var(--app-bg-gradient);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: var(--app-text);
+    min-height: 100vh;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    transition: background-color 0.4s ease, background-image 0.4s ease, color 0.3s ease;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+/* Dynamic Glassmorphism cards reflecting superhero aura */
+.glass-panel {
+  background-color: var(--card-bg) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--card-border) !important;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.4s ease, border-color 0.4s ease, box-shadow 0.3s ease;
+}
+
+/* ==========================================================================
+   PAGE & SECTION TRANSITION ANIMATIONS
+   Smooth fluid entrance when navigating between routes or switching tabs
+   ========================================================================== */
+@keyframes pageEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.995);
+    filter: blur(3px);
+  }
+  50% {
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes sectionContentSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(0.5deg);
+  }
+}
+
+.animate-page-enter {
+  animation: pageEnter 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+  will-change: transform, opacity, filter;
+}
+
+.animate-section-slide {
+  animation: sectionContentSlide 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-hero-float {
+  animation: heroFloat 8s ease-in-out infinite;
+}
+
+/* Subtle top route-transition line accent */
+@keyframes routeGlow {
+  0% {
+    transform: scaleX(0);
+    opacity: 0.8;
+  }
+  60% {
+    transform: scaleX(0.7);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+.animate-route-glow {
+  transform-origin: left;
+  animation: routeGlow 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media print {
+  aside,
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .glass-panel {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+  }
+}
+
+/* ==========================================================================
+   J.A.R.V.I.S. FUTURISTIC HUD ANIMATIONS
+   ========================================================================== */
+@keyframes jarvisSpinCw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes jarvisSpinCcw {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes jarvisPulseHalo {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.9;
+  }
+}
+
+@keyframes jarvisSoundBar {
+  0%, 100% {
+    transform: scaleY(0.28);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.jarvis-spin-cw {
+  animation: jarvisSpinCw 9s linear infinite;
+}
+
+.jarvis-spin-cw-fast {
+  animation: jarvisSpinCw 2.2s linear infinite;
+}
+
+.jarvis-spin-ccw {
+  animation: jarvisSpinCcw 6s linear infinite;
+}
+
+.jarvis-halo-pulse {
+  animation: jarvisPulseHalo 2s ease-in-out infinite;
+}
+
+.jarvis-wave-bar {
+  transform-origin: center;
+  animation: jarvisSoundBar 0.85s ease-in-out infinite;
+}
